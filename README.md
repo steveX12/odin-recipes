@@ -1,1 +1,4 @@
 # odin-recipes
+This project is a Recipe Website built as part of The Odin Project curriculum. The goal of the project is to create a simple multi-page website that showcases different dish recipes using only HTML. Each recipe page will include the name of the dish, an image, a short description, ingredients, and step-by-step cooking instructions.
+
+By completing this project, I will demonstrate my understanding of basic HTML structure, including headings, paragraphs, lists, links, and images. I will also apply proper file organization by creating multiple pages and linking them together using relative paths. In addition, I will practice using Git and GitHub for version control by creating commits, managing project progress, and pushing the project to a remote repository. This project helps strengthen both my frontend foundation and my workflow with developer tools.
